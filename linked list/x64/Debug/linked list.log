@@ -1,0 +1,37 @@
+﻿  CircleDouble02.c
+C:\Users\ksh07\source\repos\linked list\CircleDouble02.c(52,20): warning C4033: 'Reverse'은(는) 값을 반환해야 합니다.
+C:\Users\ksh07\source\repos\linked list\CircleDouble02.c(94,20): warning C4033: 'Delete'은(는) 값을 반환해야 합니다.
+  DoubleLinked02.c
+C:\Users\ksh07\source\repos\linked list\DoubleLinked02.c(50,19): warning C4033: 'ReversePrint'은(는) 값을 반환해야 합니다.
+C:\Users\ksh07\source\repos\linked list\DoubleLinked02.c(67,20): warning C4033: 'Delete'은(는) 값을 반환해야 합니다.
+  DoubleLinked01.c
+  Recursive.c
+  Recursive01.c
+  Recursive02.c
+C:\Users\ksh07\source\repos\linked list\Recursive02.c(23,13): warning C4098: 'Insert': 'void' 함수에서 값을 반환하고 있습니다.
+C:\Users\ksh07\source\repos\linked list\Recursive02.c(34,9): error C2198: 'Reverse': 호출에 인수가 너무 적습니다.
+C:\Users\ksh07\source\repos\linked list\Recursive02.c(53,16): warning C4047: '함수': 'Node *'의 간접 참조 수준이 'int'과(와) 다릅니다.
+C:\Users\ksh07\source\repos\linked list\Recursive02.c(53,15): warning C4024: 'Insert': 형식 및 실제 매개 변수 1의 형식이 서로 다릅니다.
+C:\Users\ksh07\source\repos\linked list\Recursive02.c(53,14): error C2198: 'Insert': 호출에 인수가 너무 적습니다.
+C:\Users\ksh07\source\repos\linked list\Recursive02.c(53,17): error C2440: '=': 'void'에서 'Node *'(으)로 변환할 수 없습니다.
+C:\Users\ksh07\source\repos\linked list\Recursive02.c(55,14): error C2198: 'Reverse': 호출에 인수가 너무 적습니다.
+  SingleLinked02.c
+C:\Users\ksh07\source\repos\linked list\SingleLinked02.c(19,3): warning C4033: 'Insert'은(는) 값을 반환해야 합니다.
+C:\Users\ksh07\source\repos\linked list\SingleLinked02.c(42,20): warning C4033: 'Reverse'은(는) 값을 반환해야 합니다.
+C:\Users\ksh07\source\repos\linked list\SingleLinked02.c(82,20): warning C4033: 'Delete'은(는) 값을 반환해야 합니다.
+  SingleLinked01.c
+  SingleLinked03.c
+C:\Users\ksh07\source\repos\linked list\SingleLinked03.c(42,20): warning C4033: 'Reverse'은(는) 값을 반환해야 합니다.
+C:\Users\ksh07\source\repos\linked list\SingleLinked03.c(82,20): warning C4033: 'Delete'은(는) 값을 반환해야 합니다.
+  CircleDouble01.c
+  코드를 생성하고 있습니다...
+C:\Users\ksh07\source\repos\linked list\SingleLinked03.c(52): warning C4715: 'Reverse': 모든 제어 경로에서 값을 반환하지는 않습니다.
+C:\Users\ksh07\source\repos\linked list\SingleLinked03.c(97): warning C4715: 'Delete': 모든 제어 경로에서 값을 반환하지는 않습니다.
+C:\Users\ksh07\source\repos\linked list\SingleLinked02.c(52): warning C4715: 'Reverse': 모든 제어 경로에서 값을 반환하지는 않습니다.
+C:\Users\ksh07\source\repos\linked list\SingleLinked02.c(97): warning C4715: 'Delete': 모든 제어 경로에서 값을 반환하지는 않습니다.
+C:\Users\ksh07\source\repos\linked list\SingleLinked02.c(24): warning C4715: 'Insert': 모든 제어 경로에서 값을 반환하지는 않습니다.
+C:\Users\ksh07\source\repos\linked list\DoubleLinked01.c(20): warning C4716: 'GetNewNode': 값을 반환해야 합니다.
+C:\Users\ksh07\source\repos\linked list\DoubleLinked02.c(87): warning C4715: 'Delete': 모든 제어 경로에서 값을 반환하지는 않습니다.
+C:\Users\ksh07\source\repos\linked list\DoubleLinked02.c(62): warning C4715: 'ReversePrint': 모든 제어 경로에서 값을 반환하지는 않습니다.
+C:\Users\ksh07\source\repos\linked list\CircleDouble02.c(60): warning C4715: 'Reverse': 모든 제어 경로에서 값을 반환하지는 않습니다.
+C:\Users\ksh07\source\repos\linked list\CircleDouble02.c(111): warning C4715: 'Delete': 모든 제어 경로에서 값을 반환하지는 않습니다.

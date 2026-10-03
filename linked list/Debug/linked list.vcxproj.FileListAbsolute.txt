@@ -1,0 +1,2 @@
+C:\Users\ksh07\source\repos\linked list\Debug\linked list.exe
+C:\Users\ksh07\source\repos\linked list\Debug\linked list.pdb
