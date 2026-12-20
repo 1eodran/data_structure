@@ -1,4 +1,4 @@
-//ver1.Àü¿ªº¯¼ö
+//ver1.ì „ì—­ë³€ìˆ˜
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <stdlib.h>
@@ -151,7 +151,7 @@ void InsertAtTail(int x)
 
 int main(void)
 {
-	printf("ÀÔ·ÂÈ½¼ö? ");
+	printf("ìž…ë ¥íšŸìˆ˜? ");
 	int n, x;
 	int num;
 	int num1;
@@ -159,37 +159,37 @@ int main(void)
 	scanf("%d", &n);
 	for (int i = 0; i < n; i++)
 	{
-		printf("»ðÀÔÇÒ °ªÀº?: ");
+		printf("ì‚½ìž…í•  ê°’ì€?: ");
 		scanf("%d", &x);
 		Insert(x);
 		Print();
 	}
-	printf("\nµÚÁý±â Ãâ·Â>>");
+	printf("\në’¤ì§‘ê¸° ì¶œë ¥>>");
 	ReversePrint();
 	
-	printf("\n»èÁ¦À§Ä¡? ");
+	printf("\nì‚­ì œìœ„ì¹˜? ");
 	scanf("%d", &num);
-	printf("\n°á°ú>>");
+	printf("\nê²°ê³¼>>");
 	Delete(num);
 	Print();
 
-	printf("\nÃß°¡À§Ä¡,Ãß°¡ °ª? ");
+	printf("\nì¶”ê°€ìœ„ì¹˜,ì¶”ê°€ ê°’? ");
 	scanf("%d", &num);
 	scanf("%d", &num1);
-	printf("\n°á°ú>>");
+	printf("\nê²°ê³¼>>");
 	Add(num,num1);
 	Print();
 
-	printf("\n¸Ç¾Õ »ðÀÔ°ª? ");
+	printf("\në§¨ì•ž ì‚½ìž…ê°’? ");
 	scanf("%d", &f);
 	InsertAtHead(f);
-	printf("\n¸Ç¾Õ¿¡ »ðÀÔ>>");
+	printf("\në§¨ì•žì— ì‚½ìž…>>");
 	Print();
 
-	printf("\n¸ÇµÚ »ðÀÔ°ª? ");
+	printf("\në§¨ë’¤ ì‚½ìž…ê°’? ");
 	scanf("%d", &t);
 	InsertAtTail(t);
-	printf("\n¸ÇµÚ¿¡ »ðÀÔ>>");
+	printf("\në§¨ë’¤ì— ì‚½ìž…>>");
 	Print();
 	
 }

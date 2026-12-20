@@ -1,4 +1,4 @@
-//½ºÅÃ Circle Q array·Î ±¸Çö
+//ìŠ¤íƒ Circle Q arrayë¡œ êµ¬í˜„
 //push,pop,top,IsEmpty
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
@@ -10,12 +10,12 @@ int rear = -1;
 
 void Enqueue(int x)
 {
-	if ((rear+1)%10==front) //Å¥°¡ ²Ë Ã¡À» ¶§
+	if ((rear+1)%10==front) //íê°€ ê½‰ ì°¼ì„ ë•Œ
 	{
-		printf("½ºÅÃÀÌ °¡µæ Ã¡½À´Ï´Ù.\n");
+		printf("ìŠ¤íƒì´ ê°€ë“ ì°¼ìŠµë‹ˆë‹¤.\n");
 		return;
 	}
-	else if (front == -1 && rear== -1)//Å¥°¡ ºñ¾îÀÖÀ» ¶§
+	else if (front == -1 && rear== -1)//íê°€ ë¹„ì–´ìˆì„ ë•Œ
 	{
 		front = rear = 0;
 	}
@@ -27,12 +27,12 @@ void Enqueue(int x)
 
 void Dequeue()
 {
-	if (front == -1 &&rear ==-1) // ºñ¾îÀÖÀ» ¶§
+	if (front == -1 &&rear ==-1) // ë¹„ì–´ìˆì„ ë•Œ
 	{
-		printf("½ºÅÃÀÌ ºñ¾îÀÖ½À´Ï´Ù.\n");
+		printf("ìŠ¤íƒì´ ë¹„ì–´ìˆìŠµë‹ˆë‹¤.\n");
 		return;
 	}
-	if (rear == front) // Å¥¿¡ ¿ø¼Ò°¡ ÇÏ³ª¹Û¿¡ ¾øÀ»¶§
+	if (rear == front) // íì— ì›ì†Œê°€ í•˜ë‚˜ë°–ì— ì—†ì„ë•Œ
 	{
 		front = rear = -1;
 	}
@@ -57,9 +57,9 @@ void IsEmpty()
 
 void Print()
 {
-	if (front == -1 && rear == -1) //½ºÅÃÀÌ ºñ¾úÀ» ¶§
+	if (front == -1 && rear == -1) //ìŠ¤íƒì´ ë¹„ì—ˆì„ ë•Œ
 	{
-		printf("½ºÅÃÀÌ ºñ¾ú½À´Ï´Ù.\n");
+		printf("ìŠ¤íƒì´ ë¹„ì—ˆìŠµë‹ˆë‹¤.\n");
 		return;
 	}
 	for (int i = front; i <= rear; i++)
@@ -74,32 +74,32 @@ int main(void)
 	int num, x;
 	while (1)
 	{
-		printf("1.Enqueue 2.Dequeue 3.front 4.isEmpty 5.Á¾·á? ");
+		printf("1.Enqueue 2.Dequeue 3.front 4.isEmpty 5.ì¢…ë£Œ? ");
 		scanf("%d", &num);
 		switch (num) {
 		case 1:
-			printf("Enqueue°ª?> ");
+			printf("Enqueueê°’?> ");
 			scanf("%d", &x);
 			Enqueue(x);
 			Print();
 			break;
 		case 2:
-			printf("Dequeue½ÇÇà ÈÄ Ãâ·Â> ");
+			printf("Dequeueì‹¤í–‰ í›„ ì¶œë ¥> ");
 			Dequeue();
 			Print();
 			break;
 		case 3:
-			printf("FrontÀÇ µ¥ÀÌÅÍ> ");
+			printf("Frontì˜ ë°ì´í„°> ");
 			Front();
 			break;
 		case 4:
-			printf("isEmpty Ãâ·Â> ");
+			printf("isEmpty ì¶œë ¥> ");
 			IsEmpty();
 			break;
 		case 5:
 			return 0;
 		default:
-			printf("Àß¸øµÈ ÀÔ·ÂÀÔ´Ï´Ù.\n");
+			printf("ì˜ëª»ëœ ì…ë ¥ì…ë‹ˆë‹¤.\n");
 		}
 
 	}

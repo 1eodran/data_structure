@@ -1,4 +1,4 @@
-//½ºÅÃ Q ¸®½ºÆ®·Î ±¸Çö
+//ìŠ¤íƒ Q ë¦¬ìŠ¤íŠ¸ë¡œ êµ¬í˜„
 //EnQueue DeQueue Front IsEmpty
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
@@ -42,7 +42,7 @@ void DeQueue()
 	free(tmp);
 }
 
-void Front() //½ºÅÃ Á©À§°ª Ãâ·Â??
+void Front() //ìŠ¤íƒ ì ¤ìœ„ê°’ ì¶œë ¥??
 {
 	if (front == NULL && rear == NULL) return;
 	else printf("stack top? : %d\n", front->data);

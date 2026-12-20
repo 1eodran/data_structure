@@ -1,4 +1,4 @@
-//Àç±Í ¸®¹ö½º, Àü¿ªÇÔ¼ö
+//ì¬ê·€ ë¦¬ë²„ìŠ¤, ì „ì—­í•¨ìˆ˜
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <stdlib.h>
@@ -42,12 +42,12 @@ void Reverse(Node* p)
 
 int main(void)
 {
-	printf("µ¥ÀÌÅÍ ÀÔ·Â È½¼ö? ");
+	printf("ë°ì´í„° ì…ë ¥ íšŸìˆ˜? ");
 	int x, i, n;
 	scanf("%d", &n);
 	for (i = 0; i < n; i++)
 	{
-		printf("\nº¯¼öÀÔ·Â");
+		printf("\në³€ìˆ˜ì…ë ¥");
 		scanf("%d", &x);
 		Insert(x);
 	}

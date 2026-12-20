@@ -1,4 +1,4 @@
-//ver1 Àü¿ªº¯¼ö Á¸Àç, return °ª ¾øÀ½
+//ver1 ì „ì—­ë³€ìˆ˜ ì¡´ì¬, return ê°’ ì—†ìŒ
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <stdlib.h>
@@ -99,30 +99,30 @@ void Delete(int index)
 
 int main(void)
 {
-	printf("µ¥ÀÌÅÍ ÀÔ·Â È½¼ö? ");
+	printf("ë°ì´í„° ì…ë ¥ íšŸìˆ˜? ");
 	int x, i, n;
 	int index;
 	scanf("%d", &n);
 	for (i = 0; i < n; i++)
 	{
-		printf("\nº¯¼öÀÔ·Â");
+		printf("\në³€ìˆ˜ì…ë ¥");
 		scanf("%d", &x);
 		Insert(x);
 		Print();
 	}
 	
-	printf("\nÃß°¡À§Ä¡, ÀÔ·Â°ª ?\n");
+	printf("\nì¶”ê°€ìœ„ì¹˜, ì…ë ¥ê°’ ?\n");
 	scanf("%d", &index);
 	scanf("%d", &x);
 	Add(index, x);
 	Print();
 
-	printf("\n»èÁ¦À§Ä¡\n");
+	printf("\nì‚­ì œìœ„ì¹˜\n");
 	scanf("%d", &index);
 	Delete(index);
 	Print();
 
-	printf("\nµÚÁı±âÃâ·Â\n");
+	printf("\në’¤ì§‘ê¸°ì¶œë ¥\n");
 	Reverse();
 	Print();
 }

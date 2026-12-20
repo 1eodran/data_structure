@@ -112,30 +112,30 @@ void Delete(int index)
 int main(void)
 {
 	int n, x, index;
-	printf("ÀÔ·ÂÈ½¼ö>>");
+	printf("ìž…ë ¥íšŸìˆ˜>>");
 	scanf("%d", &n);
 	printf("\n");
 	for (int i = 0; i < n; i++)
 	{
-		printf("µ¥ÀÌÅÍ ÀÔ·Â>>");
+		printf("ë°ì´í„° ìž…ë ¥>>");
 		scanf("%d", &x);
 		Insert(x);
 	}
 
-	printf("Ãâ·Â ");
+	printf("ì¶œë ¥ ");
 	Print();
 	printf("\n");
-	printf("¸®¹ö½º Ãâ·Â ");
+	printf("ë¦¬ë²„ìŠ¤ ì¶œë ¥ ");
 	Reverse();
 
-	printf("Ãß°¡À§Ä¡, Ãß°¡°ª? ");
+	printf("ì¶”ê°€ìœ„ì¹˜, ì¶”ê°€ê°’? ");
 	scanf("%d", &index);
 	scanf("%d", &x);
 	Add(index, x);
 	Print();
 	printf("\n");
 
-	printf("»èÁ¦À§Ä¡? ");
+	printf("ì‚­ì œìœ„ì¹˜? ");
 	scanf("%d", &index);
 	Delete(index);
 	Print();

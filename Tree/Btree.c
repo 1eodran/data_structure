@@ -3,11 +3,11 @@
 #include <stdbool.h>
 
 typedef struct BtreeNode_ {
-	int* keys; // Å°
-	struct BtreeNode_** child; //ÀÚ³à ³ëµå Æ÷ÀÎÅÍ
-	int t; //ÃÖ¼Ò ÀÚ³à ³ëµå¼ö t
-	int n; //ÇöÀç Å° ¼ö
-	bool leaf; //leaf node ¿©ºÎ
+	int* keys; // í‚¤
+	struct BtreeNode_** child; //ìë…€ ë…¸ë“œ í¬ì¸í„°
+	int t; //ìµœì†Œ ìë…€ ë…¸ë“œìˆ˜ t
+	int n; //í˜„ì¬ í‚¤ ìˆ˜
+	bool leaf; //leaf node ì—¬ë¶€
 }BtreeNode;
 
 BtreeNode* root;
@@ -17,9 +17,9 @@ BtreeNode* GetNewNode(int to, int leafo)
 	BtreeNode* tmp = (BtreeNode*)malloc(sizeof(BtreeNode));
 	tmp->t = to;
 	tmp->leaf = leafo;
-	tmp->keys = (int*)malloc((2 * to - 1) * sizeof(int)); //ÃÖ´ë key¼ö 2t-1
-	tmp->child = (BtreeNode**)malloc((2 * to) * sizeof(BtreeNode*)); //ÃÖ´ë ÀÚ³à ³ëµå¼ö 2t
-	tmp->n = 0; //ÇöÀç Å° ¼ö ÃÊ±âÈ­
+	tmp->keys = (int*)malloc((2 * to - 1) * sizeof(int)); //ìµœëŒ€ keyìˆ˜ 2t-1
+	tmp->child = (BtreeNode**)malloc((2 * to) * sizeof(BtreeNode*)); //ìµœëŒ€ ìë…€ ë…¸ë“œìˆ˜ 2t
+	tmp->n = 0; //í˜„ì¬ í‚¤ ìˆ˜ ì´ˆê¸°í™”
 	return tmp;
 }
 
@@ -27,7 +27,7 @@ void Insert(BtreeNode* node, int key) {
 	int i = node->n;
 
 	if (node->leaf) {
-		// ¸®ÇÁ ³ëµå¿¡ Å°¸¦ »ğÀÔ
+		// ë¦¬í”„ ë…¸ë“œì— í‚¤ë¥¼ ì‚½ì…
 		while (i >= 1 && key < node->keys[i - 1]) {
 			node->keys[i] = node->keys[i - 1];
 			i--;
@@ -36,12 +36,12 @@ void Insert(BtreeNode* node, int key) {
 		node->n++;
 	}
 	else {
-		// ÀÚ½Ä ³ëµå·Î »ğÀÔ À§Ä¡¸¦ Ã£¾Æ ÀÌµ¿
+		// ìì‹ ë…¸ë“œë¡œ ì‚½ì… ìœ„ì¹˜ë¥¼ ì°¾ì•„ ì´ë™
 		while (i >= 1 && key < node->keys[i - 1])
 			i--;
 
 		if (node->child[i]->n == (2 * node->t - 1)) {
-			// ÀÚ½Ä ³ëµå°¡ °¡µæ Â÷ ÀÖ´Â °æ¿ì
+			// ìì‹ ë…¸ë“œê°€ ê°€ë“ ì°¨ ìˆëŠ” ê²½ìš°
 			SplitChild(node, i);
 			if (key > node->keys[i])
 				i++;
@@ -54,7 +54,7 @@ void SplitChild(BtreeNode* parentNode, int childIndex) {
 	BtreeNode* childNode = parentNode->child[childIndex];
 	BtreeNode* newNode = GetNewNode(childNode->t, childNode->leaf);
 
-	// »õ·Î¿î ³ëµå¿¡ Å°¿Í ÀÚ½Ä ³ëµå º¹»ç
+	// ìƒˆë¡œìš´ ë…¸ë“œì— í‚¤ì™€ ìì‹ ë…¸ë“œ ë³µì‚¬
 	for (int j = 0; j < childNode->t - 1; j++)
 		newNode->keys[j] = childNode->keys[j + childNode->t];
 
@@ -65,7 +65,7 @@ void SplitChild(BtreeNode* parentNode, int childIndex) {
 
 	childNode->n = childNode->t - 1;
 
-	// ºÎ¸ğ ³ëµå¿¡ Å°¿Í »õ·Î¿î ÀÚ½Ä ³ëµå »ğÀÔ
+	// ë¶€ëª¨ ë…¸ë“œì— í‚¤ì™€ ìƒˆë¡œìš´ ìì‹ ë…¸ë“œ ì‚½ì…
 	for (int j = parentNode->n; j >= childIndex + 1; j--)
 		parentNode->child[j + 1] = parentNode->child[j];
 
@@ -82,7 +82,7 @@ void Delete(BtreeNode* root, int k)
 {
 	if (root == NULL)
 	{
-		printf("BÆ®¸®°¡ ºñ¾îÀÖ½À´Ï´Ù.\n");
+		printf("BíŠ¸ë¦¬ê°€ ë¹„ì–´ìˆìŠµë‹ˆë‹¤.\n");
 		return;
 	}
 
@@ -92,7 +92,7 @@ void Delete(BtreeNode* root, int k)
 	{
 		if (root->leaf)
 		{
-			printf("BÆ®¸®¿¡¼­ Å° %d¸¦ Ã£À» ¼ö ¾ø½À´Ï´Ù.\n", k);
+			printf("BíŠ¸ë¦¬ì—ì„œ í‚¤ %dë¥¼ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤.\n", k);
 			return;
 		}
 		else
@@ -127,7 +127,7 @@ void DeleteKey(BtreeNode* node, int key, int minKeys)
     {
         if (node->leaf)
         {
-            // ¸®ÇÁ ³ëµå¿¡¼­ Å°¸¦ »èÁ¦
+            // ë¦¬í”„ ë…¸ë“œì—ì„œ í‚¤ë¥¼ ì‚­ì œ
             for (int j = i; j < node->n - 1; j++)
                 node->keys[j] = node->keys[j + 1];
             node->n--;
@@ -139,21 +139,21 @@ void DeleteKey(BtreeNode* node, int key, int minKeys)
 
             if (predNode->n >= minKeys)
             {
-                // ¼±ÀÓÀÚ¿Í À§Ä¡¸¦ ¹Ù²Ù°í ¼±ÀÓÀÚ¿¡¼­ Å°¸¦ »èÁ¦
+                // ì„ ì„ìì™€ ìœ„ì¹˜ë¥¼ ë°”ê¾¸ê³  ì„ ì„ìì—ì„œ í‚¤ë¥¼ ì‚­ì œ
                 int predKey = GetPredecessor(predNode);
                 node->keys[i] = predKey;
                 DeleteKey(predNode, predKey, minKeys);
             }
             else if (succNode->n >= minKeys)
             {
-                // ÈÄÀÓÀÚ¿Í À§Ä¡¸¦ ¹Ù²Ù°í ÈÄÀÓÀÚ¿¡¼­ Å°¸¦ »èÁ¦
+                // í›„ì„ìì™€ ìœ„ì¹˜ë¥¼ ë°”ê¾¸ê³  í›„ì„ìì—ì„œ í‚¤ë¥¼ ì‚­ì œ
                 int succKey = GetSuccessor(succNode);
                 node->keys[i] = succKey;
                 DeleteKey(succNode, succKey, minKeys);
             }
             else
             {
-                // ¼±ÀÓÀÚ¿Í ÈÄÀÓÀÚ°¡ ÃÖ¼Ò Å° ¼öÀÎ °æ¿ì
+                // ì„ ì„ìì™€ í›„ì„ìê°€ ìµœì†Œ í‚¤ ìˆ˜ì¸ ê²½ìš°
                 MergeChildren(node, i);
                 DeleteKey(predNode, key, minKeys);
             }
@@ -165,7 +165,7 @@ void DeleteKey(BtreeNode* node, int key, int minKeys)
 
         if (childNode->n == minKeys - 1)
         {
-            // »èÁ¦ÇÒ Å°°¡ ÀÖ´Â ÀÚ½Ä ³ëµå°¡ ÃÖ¼Ò Å° ¼öÀÎ °æ¿ì
+            // ì‚­ì œí•  í‚¤ê°€ ìˆëŠ” ìì‹ ë…¸ë“œê°€ ìµœì†Œ í‚¤ ìˆ˜ì¸ ê²½ìš°
             BtreeNode* leftSibling = (i > 0) ? node->child[i - 1] : NULL;
             BtreeNode* rightSibling = (i < node->n) ? node->child[i + 1] : NULL;
 
@@ -197,7 +197,7 @@ void PrintBtree(BtreeNode* root)
 {
     if (root == NULL)
     {
-        printf("BÆ®¸®°¡ ºñ¾îÀÖ½À´Ï´Ù.\n");
+        printf("BíŠ¸ë¦¬ê°€ ë¹„ì–´ìˆìŠµë‹ˆë‹¤.\n");
         return;
     }
 
@@ -247,13 +247,13 @@ int main()
     Insert(root, 7);
     Insert(root, 17);
 
-    printf("BÆ®¸® Ãâ·Â:\n");
+    printf("BíŠ¸ë¦¬ ì¶œë ¥:\n");
     PrintBtree(root);
 
     Delete(root, 6);
     Delete(root, 20);
 
-    printf("BÆ®¸® »èÁ¦ ÈÄ Ãâ·Â:\n");
+    printf("BíŠ¸ë¦¬ ì‚­ì œ í›„ ì¶œë ¥:\n");
     PrintBtree(root);
 
     return 0;

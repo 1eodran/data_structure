@@ -1,4 +1,4 @@
-//½ºÅÃ Q array·Î ±¸Çö
+//ìŠ¤íƒ Q arrayë¡œ êµ¬í˜„
 //push,pop,top,IsEmpty
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
@@ -13,7 +13,7 @@ void Enqueue(int x)
 	
 	if (rear == 9)
 	{
-		printf("½ºÅÃÀÌ °¡µæ Ã¡½À´Ï´Ù.\n");
+		printf("ìŠ¤íƒì´ ê°€ë“ ì°¼ìŠµë‹ˆë‹¤.\n");
 		return;
 	}
 	a[++rear] = x;
@@ -23,7 +23,7 @@ void Dequeue()
 {
 	if (front == 0 && rear == -1)
 	{
-		printf("½ºÅÃÀÌ ºñ¾ú½À´Ï´Ù.\n");
+		printf("ìŠ¤íƒì´ ë¹„ì—ˆìŠµë‹ˆë‹¤.\n");
 		return;
 	}
 	front += 1;
@@ -55,32 +55,32 @@ int main(void)
 	int num, x;
 	while (1)
 	{
-		printf("1.Enqueue 2.Dequeue 3.front 4.isEmpty 5.Á¾·á? ");
+		printf("1.Enqueue 2.Dequeue 3.front 4.isEmpty 5.ì¢…ë£Œ? ");
 		scanf("%d", &num);
 		switch (num) {
 		case 1:
-			printf("Enqueue°ª?> ");
+			printf("Enqueueê°’?> ");
 			scanf("%d", &x);
 			Enqueue(x);
 			Print();
 			break;
 		case 2:
-			printf("Dequeue½ÇÇà ÈÄ Ãâ·Â> ");
+			printf("Dequeueì‹¤í–‰ í›„ ì¶œë ¥> ");
 			Dequeue();
 			Print();
 			break;
 		case 3:
-			printf("FrontÀÇ µ¥ÀÌÅÍ> ");
+			printf("Frontì˜ ë°ì´í„°> ");
 			Front();
 			break;
 		case 4:
-			printf("isEmpty Ãâ·Â> ");
+			printf("isEmpty ì¶œë ¥> ");
 			IsEmpty();
 			break;
 		case 5:
 			return 0;
 		default:
-			printf("Àß¸øµÈ ÀÔ·ÂÀÔ´Ï´Ù.\n");
+			printf("ì˜ëª»ëœ ì…ë ¥ì…ë‹ˆë‹¤.\n");
 		}
 
 	}

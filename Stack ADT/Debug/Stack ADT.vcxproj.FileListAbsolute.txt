@@ -1,2 +1,0 @@
-C:\Users\ksh07\source\repos\Stack ADT\Debug\Stack ADT.exe
-C:\Users\ksh07\source\repos\Stack ADT\Debug\Stack ADT.pdb

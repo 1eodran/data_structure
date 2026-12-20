@@ -1,4 +1,4 @@
-//½ºÅÃadt array·Î ±¸Çö
+//ìŠ¤íƒadt arrayë¡œ êµ¬í˜„
 //push,pop,top,IsEmpty
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
@@ -11,7 +11,7 @@ void Push(int x)
 {
 	if (top == 10 - 1)
 	{
-		printf("½ºÅÃÀÌ °¡µæ Ã¡½À´Ï´Ù.\n");
+		printf("ìŠ¤íƒì´ ê°€ë“ ì°¼ìŠµë‹ˆë‹¤.\n");
 		return;
 	}
 	ary[++top] = x;
@@ -51,32 +51,32 @@ int main(void)
 	int num, x;
 	while (1)
 	{
-		printf("1.push 2.pop 3.top 4.isEmpty 5.Á¾·á? ");
+		printf("1.push 2.pop 3.top 4.isEmpty 5.ì¢…ë£Œ? ");
 		scanf("%d", &num);
 		switch (num) {
 		case 1:
-			printf("push°ª?> ");
+			printf("pushê°’?> ");
 			scanf("%d", &x);
 			Push(x);
 			Print();
 			break;
 		case 2:
-			printf("pop½ÇÇà ÈÄ Ãâ·Â> ");
+			printf("popì‹¤í–‰ í›„ ì¶œë ¥> ");
 			Pop();
 			Print();
 			break;
 		case 3:
-			printf("topÀÇ µ¥ÀÌÅÍ> ");
+			printf("topì˜ ë°ì´í„°> ");
 			Top();
 			break;
 		case 4:
-			printf("isEmpty Ãâ·Â> ");
+			printf("isEmpty ì¶œë ¥> ");
 			IsEmpty();
 			break;
 		case 5:
 			return 0;
 		default:
-			printf("Àß¸øµÈ ÀÔ·ÂÀÔ´Ï´Ù.\n");
+			printf("ì˜ëª»ëœ ì…ë ¥ì…ë‹ˆë‹¤.\n");
 		}
 		
 	}

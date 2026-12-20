@@ -1,4 +1,4 @@
-//½ºÅÃadt list·Î ±¸Çö
+//ìŠ¤íƒadt listë¡œ êµ¬í˜„
 //push,pop,top,IsEmpty
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
@@ -73,27 +73,27 @@ int main(void)
 	int num,x;
 	while (1)
 	{
-		printf("1.push 2.pop 3.top 4.isEmpty 5.Á¾·á? ");
+		printf("1.push 2.pop 3.top 4.isEmpty 5.ì¢…ë£Œ? ");
 		scanf("%d", &num);
 		switch (num) {
 			case 1:
-				printf("push°ª?> ");
+				printf("pushê°’?> ");
 				scanf("%d", &x);
 				Push(x);
 				Print();
 				break;
 			case 2:
-				printf("pop½ÇÇà ÈÄ Ãâ·Â> ");
+				printf("popì‹¤í–‰ í›„ ì¶œë ¥> ");
 				Pop();
 				Print();
 				break;
 			case 3:
-				printf("topÀÇ µ¥ÀÌÅÍ> ");
+				printf("topì˜ ë°ì´í„°> ");
 				Top();
 				printf("\n");
 				break;
 			case 4:
-				printf("isEmpty Ãâ·Â> ");
+				printf("isEmpty ì¶œë ¥> ");
 				IsEmpty();
 				break;
 		}

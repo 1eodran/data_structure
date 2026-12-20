@@ -1,4 +1,4 @@
-//recursive print, reverse Àü¿ªº¯¼ö(ÆÄ¶ó¹ÌÅÍx)
+//recursive print, reverse ì „ì—­ë³€ìˆ˜(íŒŒë¼ë¯¸í„°x)
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <stdlib.h>
@@ -46,12 +46,12 @@ void RecurReverse(Node* tmp)
 
 int main(void)
 {
-	printf("µ¥ÀÌÅÍ ÀÔ·Â È½¼ö? ");
+	printf("ë°ì´í„° ì…ë ¥ íšŸìˆ˜? ");
 	int x, i, n;
 	scanf("%d", &n);
 	for (i = 0; i < n; i++)
 	{
-		printf("\nº¯¼öÀÔ·Â");
+		printf("\në³€ìˆ˜ì…ë ¥");
 		scanf("%d", &x);
 		Insert(x);
 	}

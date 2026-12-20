@@ -170,26 +170,26 @@ Node* Delete(Node* root, int data) {
 	else if (root->data > data) root->left = Delete(root->left, data);
 	else if (root->data < data) root->right = Delete(root->right, data);
 	else {
-		if (root->left == NULL && root->right == NULL) //leaf ³ëµåÀÎ °æ¿ì
+		if (root->left == NULL && root->right == NULL) //leaf ë…¸ë“œì¸ ê²½ìš°
 		{
 			Node* tmp = root;
 			root = NULL;
 			free(tmp);
 
 		}
-		else if (root->right == NULL)//left child¸¦ °¡Áö°í ÀÖ´Â °æ¿ì
+		else if (root->right == NULL)//left childë¥¼ ê°€ì§€ê³  ìžˆëŠ” ê²½ìš°
 		{
 			Node* tmp = root;
 			root = root->left;
 			free(tmp);
 		}
-		else if (root->left == NULL)//right child¸¦ °¡Áö°í ÀÖ´Â °æ¿ì
+		else if (root->left == NULL)//right childë¥¼ ê°€ì§€ê³  ìžˆëŠ” ê²½ìš°
 		{
 			Node* tmp = root;
 			root = root->right;
 			free(tmp);
 		}
-		else// 2 childrenÀ» °¡Áö°í ÀÖ´Â °æ¿ì
+		else// 2 childrenì„ ê°€ì§€ê³  ìžˆëŠ” ê²½ìš°
 		{
 			Node* tmp = FindMax(root->left);
 			root->data = FindMax(root->left)->data;
@@ -212,22 +212,22 @@ int main(void)
 	Insert(root, 2);
 	printf("%d ", Search(root,5));
 	printf("%d ", Search(root,4));
-	printf("\nÃÖ¼Ú°ª: %d ", FindMin(root));
-	printf("\nÃÖ´ñ°ª: %d ", FindMax(root));
-	printf("\nHeight°ª: %d \n", FindHeight(root));
+	printf("\nìµœì†Ÿê°’: %d ", FindMin(root));
+	printf("\nìµœëŒ“ê°’: %d ", FindMax(root));
+	printf("\nHeightê°’: %d \n", FindHeight(root));
 	
 	
-	printf("Preorder°ª:");
+	printf("Preorderê°’:");
 	Preorder(root);
-	printf("\nInorder°ª:");
+	printf("\nInorderê°’:");
 	Inorder(root);
-	printf("\nPostorder°ª:");
+	printf("\nPostorderê°’:");
 	Postorder(root);
 
 	printf("\nIsBST>> %d", IsBST(root));
 
 	
-	printf("\nLevelorder°ª:");
+	printf("\nLevelorderê°’:");
 	Levelorder(root);
 	return 0;
 }

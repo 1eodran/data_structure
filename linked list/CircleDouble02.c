@@ -1,4 +1,4 @@
-//ver2. Áö¿ª
+//ver2. ì§€ì—­
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <stdlib.h>
@@ -114,30 +114,30 @@ int main(void)
 {
 	int n, x, index;
 	Node* head = NULL;
-	printf("ÀÔ·ÂÈ½¼ö>>");
+	printf("ìž…ë ¥íšŸìˆ˜>>");
 	scanf("%d", &n);
 	printf("\n");
 	for (int i = 0; i < n; i++)
 	{
-		printf("µ¥ÀÌÅÍ ÀÔ·Â>>");
+		printf("ë°ì´í„° ìž…ë ¥>>");
 		scanf("%d", &x);
 		head = Insert(head, x);
 	}
 
-	printf("Ãâ·Â ");
+	printf("ì¶œë ¥ ");
 	Print(head);
 	printf("\n");
-	printf("¸®¹ö½º Ãâ·Â ");
+	printf("ë¦¬ë²„ìŠ¤ ì¶œë ¥ ");
 	head =Reverse(head);
 
-	printf("Ãß°¡À§Ä¡, Ãß°¡°ª? ");
+	printf("ì¶”ê°€ìœ„ì¹˜, ì¶”ê°€ê°’? ");
 	scanf("%d", &index);
 	scanf("%d", &x);
 	head = Add(head, index, x);
 	Print(head);
 	printf("\n");
 
-	printf("»èÁ¦À§Ä¡? ");
+	printf("ì‚­ì œìœ„ì¹˜? ");
 	scanf("%d", &index);
 	head = Delete(head, index);
 	Print(head);
