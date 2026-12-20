@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect x="1" y="1" width="798" height="328" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="34" font-size="16" fill="#1e293b" font-weight="bold" text-anchor="start">변경 전: 구조체 3종, 행마다 원형 리스트</text>
+<text x="776" y="34" font-size="13" fill="#64748b" font-weight="normal" text-anchor="end">예시 글: 첫 줄 ab, 둘째 줄 c</text>
+<rect x="30" y="120" width="130" height="90" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="95.0" y="143" font-size="15" fill="#1d4ed8" font-weight="bold" text-anchor="middle">Text</text>
+<text x="95.0" y="165" font-size="13" fill="#1e293b" font-weight="normal" text-anchor="middle">firstRow</text>
+<text x="95.0" y="184" font-size="13" fill="#1e293b" font-weight="normal" text-anchor="middle">curRow</text>
+<rect x="260" y="70" width="150" height="90" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text x="335.0" y="93" font-size="15" fill="#047857" font-weight="bold" text-anchor="middle">Row 0</text>
+<text x="335.0" y="115" font-size="13" fill="#1e293b" font-weight="normal" text-anchor="middle">firstCol</text>
+<text x="335.0" y="134" font-size="13" fill="#1e293b" font-weight="normal" text-anchor="middle">curCol</text>
+<rect x="260" y="210" width="150" height="90" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text x="335.0" y="233" font-size="15" fill="#047857" font-weight="bold" text-anchor="middle">Row 1</text>
+<text x="335.0" y="255" font-size="13" fill="#1e293b" font-weight="normal" text-anchor="middle">firstCol</text>
+<text x="335.0" y="274" font-size="13" fill="#1e293b" font-weight="normal" text-anchor="middle">curCol</text>
+<path d="M160 150 C210 150 210 115 258 115" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M335 162 L335 208" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M258 255 C222 255 222 140 258 140" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)" stroke-dasharray="5 4"/>
+<path d="M410 115 L493 115" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="520" cy="115" r="25" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+<text x="520" y="121" font-size="16" fill="#1e293b" font-weight="bold" text-anchor="middle">a</text>
+<path d="M547 115 L633 115" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<circle cx="660" cy="115" r="25" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+<text x="660" y="121" font-size="16" fill="#1e293b" font-weight="bold" text-anchor="middle">b</text>
+<path d="M660 142 C660 182 520 182 520 142" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#a)" marker-start="url(#a)" stroke-dasharray="5 4"/>
+<path d="M410 255 L493 255" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="520" cy="255" r="25" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
+<text x="520" y="261" font-size="16" fill="#1e293b" font-weight="bold" text-anchor="middle">c</text>
+<path d="M541 239 C590 205 590 305 541 271" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<text x="560" y="194" font-size="12" fill="#64748b" font-weight="normal" text-anchor="start">점선: 끝에서 처음으로 이어지는 연결</text>
+</svg>
